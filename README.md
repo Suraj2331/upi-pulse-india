@@ -45,6 +45,15 @@ Source: NPCI UPI state-wise transaction data.
 - District-level payment analysis
 - Merchant-category analysis
 - Predictive modelling of UPI growth
+## Power BI Dashboard
 
+### Dashboard Overview
+![Dashboard Overview](Dashboard-overview.png)
+
+### State Analysis
+![State Analysis](state-analysis.png)
+
+### Karnataka Analysis
+![Karnataka Analysis](karnataka-analysis.png)
 ## Author
 Data Analytics Project | 2026
